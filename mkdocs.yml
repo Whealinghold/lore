@@ -2,6 +2,8 @@ site_name: Lore of Aldamaria
 copyright: Copyright © 2026 Mystery Digital Limited. All rights reserved.
 theme:
   name: material
+  palette:
+    scheme: slate
   features:
     - navigation.sections
     - navigation.top
