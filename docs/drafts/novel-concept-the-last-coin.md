@@ -1,12 +1,12 @@
-# Novel Concept (Draft v2): *The Last Coin*
+# Novel Concept (Draft v3): *The Last Coin*
 
 > **Status: draft for Andrew's review. Not canon.** Title and protagonist name are placeholders. This page is deliberately not linked in `mkdocs.yml`. It stays inside existing lore; anything the novel invents (a named spirit, a shrine, a rite) should be written up as a lore page and reviewed before it counts as setting canon. `authoring-workflow.md` covers lore-to-fixture work only, so it sets no fiction conventions.
 >
-> **v2** folds in Andrew's decisions: the bottomless wallet, the horned night-visitor, a malevolent shadow, an island-wide wander with a Tyrian pilgrimage, and a tragic ending about pointlessness.
+> **v3** folds in Andrew's decisions: the bottomless wallet where surplus goes on survival, the visitor as the canonical Horned Lord, a bargain with the land's ancient spirit, a malevolent shadow, an island-wide wander with a Tyrian pilgrimage, a tragic ending about pointlessness, and a **novella** length.
 
 ## Logline
 
-As a teenager, a boy asked a horned stranger in his sleep that his purse would never run empty. He woke unsure it was real. It was: a malevolent second shadow now keeps the bargain by making sure that whenever he spends his last coin, some way to earn the next appears, and it never lets him have more. He is flung from coast to highland to fen, chasing redemption through gods who do not answer, and cannot even be allowed to starve.
+As a teenager, a boy asked a horned stranger in his sleep (the Horned Lord, though he doesn't know it) that his purse would never run empty. He woke unsure it was real. It was: a malevolent second shadow now keeps the bargain by making sure that whenever he spends his last coin, some way to earn the next appears, and it never lets him have more. He is flung from coast to highland to fen, chasing redemption through gods who do not answer, and cannot even be allowed to starve.
 
 ## Protagonist (placeholder: Osric)
 
@@ -19,9 +19,10 @@ As a teenager, a boy asked a horned stranger in his sleep that his purse would n
 ## The stranger and the bargain
 
 - **Scene:** he went to bed hungry after a hard day, and a tall, brawny figure with bull's horns stood at the foot of the bed. They bargained. He woke with a coin in his fist and has never been sure it wasn't a dream.
-- **Lore note on the horns:** the Horned Lord has *stag antlers* and is "not evil, but utterly without kindness". A bull-horned figure is therefore not the Horned Lord, and the Tyrians might read it as something else entirely. **Recommended:** keep the visitor an unnamed dark nature spirit of the Wild or Unseen Court, never identified on the page. Fionnán or a Wudufolc elder can recognise the *kind* of thing without naming it. Avoid tying it to any of the six Great Powers unless Andrew chooses to.
+- **Who he is:** the canonical **Horned Lord**: stag antlers, massive, "magnificent and terrifying", "utterly without kindness" but not evil. Osric, who knows nothing of the Old Powers, does not name him. Natives or druids can, and the reader may.
+- **Whose bargain it really is:** the lore's *Dreaming Beneath*: "the land itself is alive, or sleeping, or dreaming. The great powers are its faces, its moods." Osric's bargain is with the ancient spirit of the land, which wore the Horned Lord's face because that is the face the Wild shows a hungry boy. This explains why it came *in sleep*: he met the dreaming land in his own dream. It also explains the treadmill. The land is indifferent, the bargain is a mood and not a plan, and nothing is ever personal. (Keep this ambiguous on the page; druids "barely speak of it to each other".)
 - **Dreams as a hook:** the Shadow's attunement takes dreams. After the bargain Osric stops dreaming, so he cannot test "was it a dream?" against anything. That works in the novel's favour.
-- **The wallet:** it is never magically full. The deal is that as long as one small coin remains in it, the shadow upholds its end, and whenever the last coin is spent, work, luck or a stranger's errand turns up. Inference to confirm: *surplus does not last.* Savings are lost, stolen or owed, so he can never climb out.
+- **The wallet:** it is never magically full. As long as one small coin remains, the shadow upholds its end, and whenever the last coin is spent, work, luck or a stranger's errand turns up. Surplus goes on staying alive (lodgings, food, ale). If he ever nears a real surplus, fate intervenes: he is robbed, a debt or unforeseen expense appears, a patron dies, a cargo is lost. He can survive and never rise.
 - **The malevolence:** the shadow taunts. It lags, leans and lingers in wrong places, steps first into doorways and darkens a joyful moment, and is there at every near-miss. Others see only an ordinary shadow. It is the bargain made visible and also its enforcer, and it enjoys the work.
 
 ## Why the coin makes the curse worse
@@ -64,15 +65,13 @@ Close third, past tense, bleak and unsparing, in picaresque episodes. Dark humou
 
 **Act II: The Wheel (the island, years two to three).** Episodes by region, each driven by the last coin being spent: a harbour job, a salt-barge, a legion supply run, a clan feud where he translates, the Samhain gathering. In each he tries to *do right*, and each good deed backfires or evaporates. He seeks gods, druids and scholars in turn. Midpoint: he meets the horned spirit's earlier client, an old man who bargained for something else and has the same shadow and the same bitterness, who tells him there is no way out and has stopped looking. Low point: the false hope of the Salvator cult, then its collapse.
 
-**Act III: The Silence (year four).** His pilgrimage to the Father at Castra Maritima ends in nothing. Back at the coast, with a single coin and no direction, he faces the shadow without allies. A tragic ending that fits his arc: he tries the one escape the lore offers, calling out to the Wild Hunt on a dark night and offering his death. The Hunt passes, or takes him, and the coin is still in his pocket. (Options are in the questions.)
+**Act III: The Silence (year four).** His pilgrimage to the Father at Castra Maritima ends in nothing. Back at the coast, with a single coin and no direction, he faces the shadow without allies. Ending options are in the questions; the Wild Hunt has been dropped as too familiar.
 
 ## Open questions for Andrew
 
-1. **The visitor.** An unnamed lesser spirit (recommended), or one of the Great Powers in a hidden aspect? The bull horns differ from the Horned Lord's stag antlers.
-2. **Does surplus vanish?** I assumed he can never accumulate more than the next coin's worth. Confirm or amend.
-3. **The shadow's relationship to the visitor.** A separate scucca of the Shadow serving as warden, or the visitor's own shade? I lean toward leaving it unexplained.
-4. **How the book ends.** Options: (a) the Hunt takes him and the coin remains; (b) he lives on, looped forever, with the last scene a repeat of the first; (c) he finally spends the last coin and the book ends before we learn what the shadow does.
-5. **Are there any bright spots?** Tragedy of pointlessness works best with a few real moments of warmth that the shadow then ruins. Who does he come to love, and does the shadow harm them?
-6. **Real or imagined?** The brief says he cannot decide. Should the book ever confirm the curse?
-7. **Existing characters.** Mara, Fionnán, Focara Lucilla, Old Wulfstan, Ælfric se Swearta and Numerius are all natural cameos. Which would you like to feature, and which stay in the background?
-8. **Scale.** A novel (about 80–100k words) or a novella? I've sketched about four years of story time.
+1. **The ending.** The Wild Hunt is in the repo lore (Horned Lord page), so it is canonical, but it is also a very familiar European motif, so I've dropped it. Lore-grounded alternatives: (a) he goes to a barrow to give himself to the Old Woman, who keeps bodies, and the land declines him; (b) he returns to Stánford, spends the last coin on the ferry, and the story ends as the coin is replaced in his purse; (c) he puts the coin in the river and the shadow's reaction is the final image; (d) an ambiguous close in the forest, with the Horned Lord watching, indifferent.
+2. **The shadow.** A warden of the Shadow Power, a face of the Dreaming, or the Horned Lord's own shade? I lean toward leaving it unexplained.
+3. **Who does he come to love?** A tragedy of pointlessness needs a few moments of warmth for the shadow and fate to spoil. A candidate set (all existing): Mara ingen Sadhbh, Focara Lucilla, a Wudufolc woman, or a new original.
+4. **Real or imagined?** The brief has him unable to decide. Should the book ever confirm it? (A druid like Fionnán would know.)
+5. **Cameos.** Characters appear as the story needs them. Natural fits: Wulfstan (opening and perhaps the last page), Mara, Fionnán, Focara Lucilla, Ælfric se Swearta and Numerius.
+6. **Novella scale.** About 25–40k words. With four years of story time, I'd compress Act II to four or five episodes. Should the regions be trimmed (e.g. drop the far north or the fens)?
