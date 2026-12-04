@@ -1,6 +1,8 @@
-# Novel Concept (Draft v5): *The Last Coin*
+# Novel Concept (Draft v6): *The Last Coin*
 
 > **Status: draft for Andrew's review. Not canon.** Title and the protagonist's and the girl's names are placeholders. This page is deliberately not linked in `mkdocs.yml`. Anything the novel invents (a named place, a rite) should be written up as a lore page and reviewed before it counts as setting canon. `authoring-workflow.md` covers lore-to-fixture work only, so it sets no fiction conventions.
+>
+> **v6** changes: the pilgrimage ends at an inn (found pouch, drink, theft); the shadow leads him into the wild woods and the Hunt; the girl stays in Stánford; the older stranger and Lucilla's return are cut. Chronology is straight.
 >
 > **v5** changes: the pilgrimage is to **Focara** (home), the Wild Hunt is the ending and means surrender of selfhood, the girl is a friend he cannot risk speaking to, and the druid of Stánford (Fionnán) gives honest advice. The route runs Stánford, midlands, highlands, Great Gathering. Format: **novella** (about 25–40k words).
 
@@ -40,8 +42,15 @@ A girl in Stánford (placeholder: **Wynflæd**, from the lore's name table) who 
 
 - **Where home already is:** the **Shrine of the Crossroads** in Stánford has a shared altar of Viatrix and Focara: Viatrix "for the road that brought travellers here, Focara for those who have made the crossing their home". **Focara Lucilla** tends it, blessing departures each morning and returns each evening. So the home he seeks may be the one he leaves behind, and the first blessing he receives is a blessing for departure.
 - **The pilgrimage:** he sets out through the midlands toward a greater Focara hearth-shrine in the south (the lore places a Focari trainer, Flavia, at Castra Tertia), carrying a hope of "home" he cannot define. Castra Tertia is the destination he never reaches.
-- **Why he stops:** something stops him in the midlands, and it need not be the curse. Options in the questions below.
+- **Why he stops:** see "The inn" below. It is his own choice, and the curse is an available explanation but never a necessary one.
 - **Allegory:** the search for home that he never finds, and the question whether he could have had it all along.
+
+## The inn (the pilgrimage's end)
+
+In the midlands Osric finds a pouch of coin on the road. For the first time in years he has a surplus. He takes a room at an inn and orders a good bed, then drinks until he is very drunk. He wakes sick and tired with the pouch gone, stolen, and only his own coins left. Frustrated and ashamed, he gives up the pilgrimage.
+
+- **Why it works with the rule:** the curse reading is that fate strips any surplus. The plain reading is that he got drunk in a strange inn with a purse in plain sight. Both are fully available, and the theft happens while he is unconscious. The choices that lose the money (the bed, the ale) are all his.
+- **Why it ends the pilgrimage:** the pilgrimage was an attempt to take control. He gives it up not because of an external barrier but because he has been shown, again, that he cannot hold what he is given.
 
 ## Fionnán, honest and unhelpful
 
@@ -50,35 +59,35 @@ The druid of Stánford (Fionnán the Grey) appears in Act I. He gives honest adv
 ## Setting and route
 
 1. **Stánford Mercatum:** Wulfstan at the ferry, Mara's tavern, the market on Mercurath, the Shrine of the Crossroads, Fionnán's house at the edge of the native quarter.
-2. **The occupied midlands:** a mixed economy of coin and obligation. Money Changers, translator work, and the pilgrimage he starts and cannot finish.
-3. **The highlands:** coin accepted only at a premium. Hēahfolc clans, perhaps Dún Marbh.
-4. **A Great Gathering, at the end.** **Samhain** (the Thinning) is the natural fit: "the festival of death", held at the standing stones and barrows, with the veil at its thinnest. The Tyrians keep a mile's distance. An outsider who stumbles into it, or hangs at its edge, is where the Hunt can find him.
+2. **The occupied midlands:** a mixed economy of coin and obligation. Money Changers, translator work, the road, and the inn.
+3. **The wild woods:** the shadow seems to point toward them, and on a whim he follows it, giving up control. These are the deep forests of the Wudufolc, "strange and ancient even by native standards", and the Horned Lord's sacred places: "deep forests where no woodcutter goes". The Hunt is there.
+
+The highlands and a Great Gathering are no longer required. A Samhain gathering (a festival of the dead at the barrows) remains an option if Andrew wants a set piece before the woods.
 
 ## The Wild Hunt
 
-The Wild Hunt is in the repo's Horned Lord lore: on the darkest nights he rides with spectral riders and hounds, and a warrior who calls out to the Hunt, offering their death, may ride with him forever.
+The Wild Hunt is in the repo's Horned Lord lore: on the darkest nights he rides with spectral riders and hounds, and a warrior who calls out to it, offering their death, may ride with him forever.
 
-- **Meaning:** surrender. Osric gives up his selfhood, admits the loss and lets himself be consumed by bestial pursuit: pursuit, hunger and the chase, with no more choosing. It is the opposite of "taking responsibility".
-- **Ambiguity:** on the page it is a storm, drink, hunger, cold, madness, or the Hunt. He may call out. Whether anything answers is never settled.
-- **The last image:** unsettled. Options in the questions.
+- **Meaning:** surrender. Osric gives up control, admits the loss of selfhood and lets himself be consumed by bestial pursuit. It is the opposite of taking responsibility.
+- **The mechanism:** the shadow points, he follows without choosing, and he "stumbles on" the Hunt. The act of giving up is the whole climax.
+- **Ambiguity:** on the page it is a storm, drink, hunger, cold, madness, or the Hunt. Whether anything answers is never settled.
 
 ## Tone
 
 Close third, past tense, bleak and unsparing, in short picaresque episodes with dark humour. Quiet dread with no reveal. The reader should be able to finish and honestly disagree with a friend about whether he was cursed.
 
-## Three-act shape (novella)
+## Three-act shape (novella, straight chronology)
 
 **Act I: The Purse (Stánford).** The pattern of the last coin and the vanishing surplus. The girl, who is kind to him, and the sentence he does not say. Fionnán's advice, misread. Lucilla's morning blessing of departures. A hard loss, partly his own doing, sends him toward Focara.
 
-**Act II: The Road (midlands).** A few episodes, each driven by the last coin: a harbour or salt job, a legion supply run, a Money Changer's counter. In each he tries to do right, and something undoes it. The pilgrimage stalls. Midpoint: an older stranger with the same story. A winter or a debt turns him toward the highlands.
+**Act II: The Road (midlands).** A few episodes, each driven by the last coin, in which he tries to do right and something undoes it. Then the pouch, the inn and the theft. He gives up the pilgrimage.
 
-**Act III: The Thinning (highlands, Samhain).** Poor and furious, he comes to the edge of a gathering at a barrow. The dead are named in the fire, and he has no one to name. On the darkest night he calls out, or does not. The book ends before we know what answered.
+**Act III: The Wild Woods.** With nowhere to go, he sees the shadow point toward the forest and follows it on a whim. The woods, the dark, the sound of horns or a storm. He stumbles on the Hunt. The book ends before we know what answered. The girl stays in Stánford.
 
 ## Open questions for Andrew
 
-1. **What stops the pilgrimage?** A hard winter, a fever, the last coin gone, a job that pulls him north, a robbery, or a moment of nerve failing at the ford of a river? (The last would echo the girl.)
-2. **Does he call out to the Hunt?** Yes and it is ambiguous, no and it takes him anyway, or he turns back at the last moment?
-3. **The girl at the end.** Does the book show her again (married, waiting, or simply gone), or leave her behind in Stánford?
-4. **Does Lucilla reappear?** For example, an echo of her blessing at the end, or a letter or token?
-5. **Who is the older stranger in Act II** (a one-off, a Money Changer, a Viatrix priest)?
-6. **Frame:** straight chronology (my default) or a retrospective telling, which would make "never confirmed" harder to keep?
+1. **Lucilla's return.** I recommend she does *not* reappear. Her only job is the opening blessing of departures. A return would give him closure and soften the central loss: he never finds home. If you want a device, an echo in the *language* of the final lines (not a scene) can close the loop without rewarding him.
+2. **The older stranger.** I recommend cutting him. A mirror or foil character is usually a "ghost of the future" figure who shows the hero where he is heading. Here that would risk confirming the curse (another sufferer means it is real) and duplicate Fionnán's role. The inn scenes and Fionnán give you the same contrast.
+3. **A Samhain gathering?** Keep it as an Act III set piece before the woods, or drop it for a simpler, darker forest ending?
+4. **Does he call out to the Hunt,** or is he simply taken, or does he turn back?
+5. **The last image:** the coin in his pocket, the shadow, or the girl's name unspoken?
