@@ -18,7 +18,7 @@ As a teenager, a boy asked a horned stranger in his sleep (the Horned Lord, thou
 
 ## The stranger and the bargain
 
-- **Scene:** he went to bed hungry after a hard day, and a tall, brawny figure with bull's horns stood at the foot of the bed. They bargained. He woke with a coin in his fist and has never been sure it wasn't a dream.
+- **Scene:** he went to bed hungry after a hard day, and a tall, brawny figure with a stag's antlers stood at the foot of the bed. They bargained. He woke with a coin in his fist and has never been sure it wasn't a dream.
 - **Who he is:** the canonical **Horned Lord**: stag antlers, massive, "magnificent and terrifying", "utterly without kindness" but not evil. Osric, who knows nothing of the Old Powers, does not name him. Natives or druids can, and the reader may.
 - **Whose bargain it really is:** the lore's *Dreaming Beneath*: "the land itself is alive, or sleeping, or dreaming. The great powers are its faces, its moods." Osric's bargain is with the ancient spirit of the land, which wore the Horned Lord's face because that is the face the Wild shows a hungry boy. This explains why it came *in sleep*: he met the dreaming land in his own dream. It also explains the treadmill. The land is indifferent, the bargain is a mood and not a plan, and nothing is ever personal. (Keep this ambiguous on the page; druids "barely speak of it to each other".)
 - **Dreams as a hook:** the Shadow's attunement takes dreams. After the bargain Osric stops dreaming, so he cannot test "was it a dream?" against anything. That works in the novel's favour.
@@ -65,7 +65,7 @@ Close third, past tense, bleak and unsparing, in picaresque episodes. Dark humou
 
 **Act II: The Wheel (the island, years two to three).** Episodes by region, each driven by the last coin being spent: a harbour job, a salt-barge, a legion supply run, a clan feud where he translates, the Samhain gathering. In each he tries to *do right*, and each good deed backfires or evaporates. He seeks gods, druids and scholars in turn. Midpoint: he meets the horned spirit's earlier client, an old man who bargained for something else and has the same shadow and the same bitterness, who tells him there is no way out and has stopped looking. Low point: the false hope of the Salvator cult, then its collapse.
 
-**Act III: The Silence (year four).** His pilgrimage to the Father at Castra Maritima ends in nothing. Back at the coast, with a single coin and no direction, he faces the shadow without allies. Ending options are in the questions; the Wild Hunt has been dropped as too familiar.
+**Act III: The Silence (year four).** His pilgrimage to the Father at Castra Maritima ends in nothing. Back at the coast, with a single coin and no direction, he faces the shadow without allies. Ending options are in the questions.
 
 ## Open questions for Andrew
 
