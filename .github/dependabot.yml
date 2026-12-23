@@ -1,0 +1,26 @@
+# Grouped: one PR per ecosystem for security updates and one for version updates,
+# across every directory, instead of one PR per package per folder.
+version: 2
+updates:
+  - package-ecosystem: github-actions
+    directory: "/"
+    schedule:
+      interval: weekly
+    groups:
+      all-security:
+        applies-to: security-updates
+        patterns: ["*"]
+      all-updates:
+        applies-to: version-updates
+        patterns: ["*"]
+  - package-ecosystem: pip
+    directory: "/"
+    schedule:
+      interval: weekly
+    groups:
+      all-security:
+        applies-to: security-updates
+        patterns: ["*"]
+      all-updates:
+        applies-to: version-updates
+        patterns: ["*"]
